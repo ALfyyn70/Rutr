@@ -1,0 +1,14 @@
+[workspace]
+members = ["apps/desktop/src-tauri", "crates/*"]
+resolver = "2"
+
+# debuginfo dimatikan agar rustc tidak kehabisan RAM
+[profile.dev]
+debug = 0
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+panic = "abort"
+strip = true

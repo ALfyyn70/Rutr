@@ -1,0 +1,27 @@
+{
+  "remoteRoot": "/content/Rutr",
+  "autoSync": true,
+  "pollInterval": 10,
+  "deleteSync": false,
+  "include": [
+    "**/*"
+  ],
+  "exclude": [
+    ".git/**",
+    ".venv/**",
+    "node_modules/**",
+    "__pycache__/**",
+    ".Rproj.user/**",
+    ".colabsync/**",
+    "*.tmp",
+    "*.log",
+    "**/node_modules/**",
+    "target/**",
+    "**/dist/**",
+    "**/build/**",
+    "**/.svelte-kit/**",
+    "**/.env*"
+  ],
+  "maxFileSize": 524288000,
+  "transferConcurrency": 3
+}
